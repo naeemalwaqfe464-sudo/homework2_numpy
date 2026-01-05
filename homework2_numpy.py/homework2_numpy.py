@@ -1,4 +1,4 @@
-# Name: Mousa Alzeer
+# Name: NAEEM AL WAQFI
 
 import numpy as np
 
@@ -40,3 +40,4 @@ print(np.sort(arr, axis=1))
 print(arr[arr > 50])
 print(np.random.randint(1, 101, size=(2, 3)))
 print(np.add(arr, 10))
+
